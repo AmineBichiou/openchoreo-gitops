@@ -4,9 +4,3 @@ metadata:
   name: gitops-live
   labels:
     openchoreo.dev/control-plane: "true"
-apiVersion: v1
-kind: Namespace
-metadata:
-  name: gitops-live
-  labels:
-    openchoreo.dev/control-plane: "true"
