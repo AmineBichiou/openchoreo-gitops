@@ -1,0 +1,16 @@
+apiVersion: openchoreo.dev/v1alpha1
+kind: Component
+metadata:
+  name: gitops-live
+  namespace: gitops-live
+  labels:
+    openchoreo.dev/project: default
+  annotations:
+    openchoreo.dev/display-name: "GitOps Live v1"
+spec:
+  owner:
+    projectName: default
+  componentType:
+    kind: ClusterComponentType
+    name: deployment/service
+  autoDeploy: true
