@@ -6,7 +6,7 @@ metadata:
   labels:
     openchoreo.dev/project: default
   annotations:
-    openchoreo.dev/display-name: "GitOps Live v1"
+    openchoreo.dev/display-name: "GitOps Live v2"
 spec:
   owner:
     projectName: default
